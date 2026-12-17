@@ -56,3 +56,9 @@ The trained model was saved using Joblib and successfully loaded again to genera
 
 ## Author
 Srijan
+
+## Dataset Information
+
+The dataset used in this project is a CSV file of approximately 29.8 MB. Due to GitHub's regular file upload size limitations, the dataset is not included in this repository.
+
+The dataset was used for data preprocessing, exploratory data analysis, hypothesis testing, feature engineering, model training, and evaluation.
